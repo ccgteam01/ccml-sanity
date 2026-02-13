@@ -1,25 +1,25 @@
 import heroSlide from './heroSlide'
 import researchArea from './researchArea'
 import collaborator from './collaborator'
-import person from './person'
 import publication from './publication'
 import newsItem from './newsItem'
-import opportunity from './opportunity'
-import galleryItem from './galleryItem'
-import contactInfo from './contactInfo'
-import aboutPage from './aboutPage'
-import siteSettings from './siteSettings'
+import album from './album'
+import {courseType} from './courseType'
+import {lectureType} from './lectureType'
+import coworker from './coworker'
+import alumni from './alumni'
+import award from './award'
 
 export const schemaTypes = [
   heroSlide,
   researchArea,
   collaborator,
-  person,
   publication,
   newsItem,
-  opportunity,
-  galleryItem,
-  contactInfo,
-  aboutPage,
-  siteSettings,
+  album,
+  courseType,
+  lectureType,
+  coworker,
+  alumni,
+  award,
 ]
