@@ -9,17 +9,18 @@
     "start": "sanity start",
     "build": "sanity build",
     "deploy": "sanity deploy",
-    "deploy-graphql": "sanity graphql deploy"
+    "deploy-graphql": "sanity graphql deploy",
+    "migrate:content": "tsx scripts/migrate-content.ts"
   },
   "keywords": [
     "sanity"
   ],
   "dependencies": {
     "@sanity/client": "^7.14.1",
-    "@sanity/vision": "^5.9.0",
+    "@sanity/vision": "^5.13.0",
     "react": "^19.1",
     "react-dom": "^19.1",
-    "sanity": "^5.9.0",
+    "sanity": "^5.13.0",
     "sanity-plugin-media": "^4.1.1",
     "styled-components": "^6.1.18"
   },
@@ -28,6 +29,7 @@
     "@types/react": "^19.1",
     "eslint": "^9.28",
     "prettier": "^3.5",
+    "tsx": "^4.19.2",
     "typescript": "^5.8"
   },
   "prettier": {
