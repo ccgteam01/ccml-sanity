@@ -12,12 +12,20 @@ import award from './award'
 import hardware from './hardware'
 import software from './software'
 import generalResearch from './generalResearch'
+import theme from './theme'
+import computePlatform from './computePlatform'
+import pageBanner from './pageBanner'
+import blogPost from './blogPost'
 
 export const schemaTypes = [
   heroSlide,
   researchArea,
   collaborator,
   publication,
+  theme,
+  computePlatform,
+  pageBanner,
+  blogPost,
   newsItem,
   album,
   courseType,
