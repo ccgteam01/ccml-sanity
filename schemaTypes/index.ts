@@ -16,6 +16,8 @@ import theme from './theme'
 import computePlatform from './computePlatform'
 import pageBanner from './pageBanner'
 import blogPost from './blogPost'
+import homepage from './homepage'
+import contact from './contact'
 
 export const schemaTypes = [
   heroSlide,
@@ -26,6 +28,8 @@ export const schemaTypes = [
   computePlatform,
   pageBanner,
   blogPost,
+  homepage,
+  contact,
   newsItem,
   album,
   courseType,
